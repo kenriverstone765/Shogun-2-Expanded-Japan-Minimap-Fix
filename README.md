@@ -11,7 +11,7 @@ This guide is for people who have never used GitHub. You need no account. You do
 | File | From | What it does |
 |---|---|---|
 | `version.dll` | this page | Minimap pins, clicks and camera marker on the enlarged map |
-| `dinput8.dll` | [Eyshma's Fixing and Convenience Project](https://github.com/Psychocrysma/Total-War-Shogun-2-Fixing-and-Convenience-project) | Every clan button starts the right clan, right chances for agent actions, borderless window, bigger interface on large screens, and fixes for battles (gates, walls, artillery, Fire by Rank) |
+| `dinput8.dll` | [Eyshma's Fixing and Convenience Project](https://github.com/Psychocrysma/Total-War-Shogun-2-Fixing-and-Convenience-project) | Right chances for agent actions, borderless window, bigger interface on large screens, and fixes for battles (gates, walls, artillery, Fire by Rank) |
 
 The mods run without them. The game plays better with both.
 
