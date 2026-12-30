@@ -61,8 +61,9 @@ Close the game and delete the four files. Your saves are not affected.
 
 - The minimap fix leaves the base game's map, Rise of the Samurai, Fall of the Samurai and the maps of other mods as they are.
 - It changes no game files and no saves.
-- It works with or without Eyshma's DLL. Tested in game with 0.9.2.
+- It works with or without Eyshma's DLL. Tested in game with 0.9.4. With both, this fix takes care of my map and Eyshma's takes care of all other maps. You do not need to change `tws2fix.ini`.
+- Version 1.2 switches itself off next to Eyshma's 0.9.4. If you have both, take 1.3.
 - `enabled=0` in `hokkaido_minimap.ini` switches it off.
 - Eyshma's battle fixes are for single player. Remove `dinput8.dll` before you play multiplayer.
 
-SHA-256 of `version.dll` 1.2: `4706294554594cffc433bb8fa63c613b1eff720c26dd6099c72efdb4435a6210`
+SHA-256 of `version.dll` 1.3: `155a166dcdc8b7fdfe9216b89dca840b1aa0735c347fd3e972730dc10ddcca5a`
